@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.SPRINT1_T" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#000000</item>
+        <item name="colorOnBackground">#000000</item>
+        <item name="bottomNavBackground">@color/bottom_nav_light</item>
+    </style>
+
+    <style name="Theme.SPRINT1_T" parent="Base.Theme.SPRINT1_T" />
+</resources>

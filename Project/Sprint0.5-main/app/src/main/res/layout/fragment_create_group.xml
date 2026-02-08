@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp"
+    android:layout_marginTop="50dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:showDividers="middle"
+        android:dividerPadding="8dp">
+
+        <!-- Group Name -->
+        <EditText
+            android:id="@+id/etGroupName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Group Name"
+            android:inputType="text"
+            android:padding="10dp" />
+
+        <!-- Goal Amount -->
+        <EditText
+            android:id="@+id/etGoalAmount"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Goal Amount"
+            android:inputType="numberDecimal"
+            android:padding="10dp" />
+
+        <!-- Challenge Title -->
+        <EditText
+            android:id="@+id/etChallengeTitle"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Challenge Title"
+            android:inputType="text"
+            android:padding="10dp" />
+
+        <!-- Frequency -->
+        <Spinner
+            android:id="@+id/spinnerFrequency"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:padding="8dp" />
+
+        <!-- Notes -->
+        <EditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Notes"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:padding="10dp" />
+
+        <!-- Create Group -->
+        <Button
+            android:id="@+id/btnCreateGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#4CAF50"
+            android:minHeight="48dp"
+            android:padding="10dp"
+            android:text="Create Group" />
+    </LinearLayout>
+</ScrollView>
